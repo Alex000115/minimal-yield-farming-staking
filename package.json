@@ -1,0 +1,8 @@
+{
+  "name": "minimal-yield-farming",
+  "version": "1.0.0",
+  "description": "ERC-20 Staking and Reward Distribution Pool",
+  "dependencies": {
+    "@openzeppelin/contracts": "^5.0.0"
+  }
+}
